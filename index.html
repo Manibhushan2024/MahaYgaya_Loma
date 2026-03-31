@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>अखिल विश्व कल्याणार्थ श्री सियाराम नाम महायज्ञ | गायघाट, मुजफ्फरपुर</title>
+  <meta name="description" content="अखिल विश्व कल्याणार्थ श्री सियाराम नाम महायज्ञ (मलमास मेला) - लोमा कचहरी, गायघाट, मुजफ्फरपुर, बिहार। 20 मई से 30 मई 2026। विश्व शांति और मानव कल्याण।" />
+  <meta name="keywords" content="महायज्ञ, मुजफ्फरपुर, गायघाट, सियाराम, मलमास मेला, बिहार, दान, पंजीकरण" />
+  <meta property="og:title" content="श्री सियाराम नाम महायज्ञ — गायघाट, मुजफ्फरपुर" />
+  <meta property="og:description" content="20 से 30 मई 2026 — विश्व शांति एवं मानव कल्याण के लिए महायज्ञ" />
+
+  <!-- Razorpay Checkout -->
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi:ital@0;1&family=Baloo+2:wght@400;500;600;700;800&family=Rozha+One&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 🔊 Om Audio (silent until triggered) -->
+  <audio id="omAudio" preload="none">
+    <!-- Web Audio API used for Om sound — no file needed -->
+  </audio>
+
+  <!-- ✨ Floating particles -->
+  <div class="particles" id="particles"></div>
+
+  <!-- 🌸 Mandala Background -->
+  <div class="mandala-bg" aria-hidden="true">
+    <div class="mandala-ring ring1"></div>
+    <div class="mandala-ring ring2"></div>
+    <div class="mandala-ring ring3"></div>
+  </div>
+
+  <!-- 🔔 Top Ticker -->
+  <div class="ticker-wrapper">
+    <div class="ticker-label">🕉️ जय श्री राम</div>
+    <div class="ticker-content">
+      <span>🙏 अखिल विश्व कल्याणार्थ श्री सियाराम नाम महायज्ञ (मलमास मेला) &nbsp;|&nbsp; 📅 20 मई से 30 मई 2026 &nbsp;|&nbsp; 📍 लोमा कचहरी, गायघाट, मुजफ्फरपुर, बिहार &nbsp;|&nbsp; 📞 7766849909 &nbsp;|&nbsp; 🔥 विश्व शांति और मानव कल्याण &nbsp;|&nbsp; 🌸 सभी भक्तों का स्वागत है &nbsp;|&nbsp; 🕉️ राम राम राम राम &nbsp;|&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- 🧭 Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="om-symbol">🕉️</span>
+      <span class="nav-title">श्री महायज्ञ</span>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="मेनू खोलें">☰</button>
+    <!-- 🚩 Bhagwa Theme Toggle -->
+    <div class="bhagwa-toggle">
+      <span class="tgl-label">भगवा 🚩</span>
+      <label class="toggle-switch" title="भगवा थीम बदलें">
+        <input type="checkbox" id="themeToggle" onchange="toggleBhagwaMode()">
+        <span class="tgl-track"><span class="tgl-thumb"></span></span>
+      </label>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero" onclick="closeMenu()">🏠 होम</a></li>
+      <li><a href="#about" onclick="closeMenu()">📖 परिचय</a></li>
+      <li><a href="#darshan" onclick="closeMenu()">🔥 दर्शन</a></li>
+      <li><a href="#gallery" onclick="closeMenu()">📸 गैलरी</a></li>
+      <li><a href="#schedule" onclick="closeMenu()">📅 कार्यक्रम</a></li>
+      <li><a href="#saints" onclick="closeMenu()">🙏 संत</a></li>
+      <li><a href="#register" onclick="closeMenu()">📝 पंजीकरण</a></li>
+      <li><a href="#donation" onclick="closeMenu()">💛 दान करें</a></li>
+      <li><a href="#contact" onclick="closeMenu()">📞 संपर्क</a></li>
+    </ul>
+  </nav>
+
+  <!-- 🌟 HERO SECTION -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-anim"></div>
+    <div class="chakra-bg"></div>
+
+    <!-- Divine Light Rays -->
+    <div class="light-rays" aria-hidden="true">
+      <div class="ray"></div><div class="ray"></div><div class="ray"></div>
+      <div class="ray"></div><div class="ray"></div><div class="ray"></div>
+      <div class="ray"></div><div class="ray"></div>
+    </div>
+
+    <div class="flame-container">
+      <div class="flame flame1"></div>
+      <div class="flame flame2"></div>
+      <div class="flame flame3"></div>
+    </div>
+
+    <!-- Floating Diyas -->
+    <div class="diya-float diya-left" aria-hidden="true">🪔</div>
+    <div class="diya-float diya-right" aria-hidden="true">🪔</div>
+
+    <div class="hero-content">
+      <div class="divine-badge">🕉️ श्री सीतारामाभ्यां नमः &nbsp;|&nbsp; श्री गणेशाय नमः &nbsp;|&nbsp; श्री हनुमते नमः</div>
+      <h1 class="hero-title">
+        <span class="title-top">अखिल विश्व कल्याणार्थ</span>
+        <span class="title-main">श्री सियाराम नाम महायज्ञ</span>
+        <span class="title-sub">(मलमास मेला)</span>
+      </h1>
+      <div class="hero-divider"><span>✦ ॐ ✦ ॐ ✦ ॐ ✦</span></div>
+      <div class="hero-details">
+        <div class="hero-detail-item">
+          <span class="detail-icon">📍</span>
+          <span>लोमा कचहरी, गायघाट, मुजफ्फरपुर, बिहार</span>
+        </div>
+        <div class="hero-detail-item">
+          <span class="detail-icon">📅</span>
+          <span>20 मई 2026 (बुधवार) से 30 मई 2026 (शनिवार)</span>
+        </div>
+        <div class="hero-detail-item">
+          <span class="detail-icon">🔥</span>
+          <span>10 दिवसीय महायज्ञ — विश्व शांति एवं मानव कल्याण</span>
+        </div>
+      </div>
+      <!-- Countdown injected by JS -->
+      <div class="hero-buttons">
+        <a href="#donation" class="btn btn-primary">💛 ऑनलाइन दान / सहयोग</a>
+        <a href="#register" class="btn btn-secondary">📝 पंजीकरण करें</a>
+        <a href="https://wa.me/917766849909" target="_blank" rel="noopener" class="btn btn-whatsapp">💬 WhatsApp करें</a>
+      </div>
+      <div class="doha-box">
+        <p>तुलसी पंछी के पिये, घटे न सरिता नीर।<br/>धर्म किये धन न घटे, जो सहाय रघुबीर॥</p>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-arrow"></div>
+      <span>नीचे देखें</span>
+    </div>
+  </section>
+
+  <!-- ✨ ABOUT SECTION -->
+  <section class="section about-section" id="about">
+    <!-- Decorative lotus -->
+    <div class="section-lotus" aria-hidden="true">🪷</div>
+    <div class="section-header">
+      <div class="section-icon">🙏</div>
+      <h2 class="section-title">महायज्ञ का परिचय</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="about-container">
+      <div class="about-card main-about">
+        <div class="about-icon-big">🪔</div>
+        <p class="about-text">प्रिय श्रद्धालु जन! बड़े हर्ष के साथ सूचित किया जाता है कि श्री माँ चामुण्डा की असीम कृपा से <strong>अखिल विश्व कल्याणार्थ श्री सियाराम नाम महायज्ञ (मलमास मेला)</strong> होने जा रहा है।</p>
+        <p class="about-text">आप सभी भक्तों से अनुरोध है कि <strong>तन, मन, वचन और धन</strong> से सहयोग देकर इस महायज्ञ को सफल बनाएं एवं अपने-अपने घर परिवार पर माँ चामुण्डा की दया प्राप्त करें।</p>
+        <div class="shloka-box">
+          <p>🌿 <em>रामो राजमणिः सदा विजयते, रामं रमेशं भजे।<br/>रामेणाभिहता निशाचरचमू, रामाय तस्मै नमः॥</em></p>
+        </div>
+        <p class="about-highlight"><strong>🙏 जय श्री माँ चामुण्डा 🙏</strong></p>
+      </div>
+      <div class="about-features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🌍</div>
+          <div class="feature-card-text">
+            <h3>विश्व शांति</h3>
+            <p>सम्पूर्ण विश्व में शांति और सद्भाव के लिए यह महायज्ञ आयोजित है</p>
+          </div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🤝</div>
+          <div class="feature-card-text">
+            <h3>मानव कल्याण</h3>
+            <p>सभी मानवों के कल्याण और उत्थान के लिए यज्ञ की पवित्र अग्नि जलेगी</p>
+          </div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🎡</div>
+          <div class="feature-card-text">
+            <h3>मेला महोत्सव</h3>
+            <p>झूला, मारुती सर्कस, खेल, मीना बाजार, मिठाई की दुकानें और बहुत कुछ</p>
+          </div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📿</div>
+          <div class="feature-card-text">
+            <h3>अखंड रामधुन</h3>
+            <p>9 दिन तक निरंतर चलने वाली अखंड रामधुन — मन को शांति प्रदान करेगी</p>
+          </div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🌸</div>
+          <div class="feature-card-text">
+            <h3>भव्य कलश यात्रा</h3>
+            <p>501 कुमारी कन्याओं द्वारा भव्य कलश शोभा यात्रा का दिव्य आयोजन</p>
+          </div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🍱</div>
+          <div class="feature-card-text">
+            <h3>महाप्रसाद वितरण</h3>
+            <p>सभी भक्तों के लिए निःशुल्क महाप्रसाद — हर दिन भंडारा का आयोजन</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔥 YAGYA DARSHAN SECTION (Photo Gallery) -->
+  <section class="darshan-section" id="darshan">
+    <div class="darshan-overlay"></div>
+    <div class="darshan-content">
+      <div class="darshan-header">
+        <div class="darshan-icon">🔥</div>
+        <h2 class="darshan-title">यज्ञ दर्शन</h2>
+        <p class="darshan-subtitle">पावन यज्ञ की दिव्य झलकियाँ — Glimpses of the Sacred Yagya</p>
+      </div>
+
+      <div class="darshan-grid">
+        <!-- Main large image -->
+        <div class="darshan-card darshan-main">
+          <img src="yagya-ceremony.jpg" alt="श्री सियाराम नाम महायज्ञ — हवन अनुष्ठान" loading="lazy"
+            onerror="this.style.display='none'; this.parentElement.classList.add('darshan-card-fallback')" />
+          <div class="darshan-card-label">🔥 महायज्ञ हवन अनुष्ठान</div>
+        </div>
+
+        <!-- Baba real photo in second slot -->
+        <div class="darshan-card">
+          <img src="baba-real.jpg" alt="श्री 108 अभिलाष शरण बाबा — आयोजक" loading="lazy"
+            onerror="this.style.display='none'; this.parentElement.classList.add('darshan-card-fallback')" />
+          <div class="darshan-card-label">🙏 श्री 108 अभिलाष शरण बाबा</div>
+        </div>
+
+        <!-- Gemini generated spiritual image -->
+        <div class="darshan-card">
+          <img src="Gemini_Generated_Image_i69j3i69j3i69j3i.png" alt="दिव्य यज्ञ अनुष्ठान — महायज्ञ" loading="lazy"
+            onerror="this.style.display='none'; this.parentElement.classList.add('darshan-card-fallback')" />
+          <div class="darshan-card-label">✨ दिव्य यज्ञ अनुष्ठान</div>
+        </div>
+
+        <!-- Placeholder with spiritual info -->
+        <div class="darshan-card darshan-info-card">
+          <div class="darshan-info-inner">
+            <div class="di-icon">📿</div>
+            <h3>9 दिन</h3>
+            <p>अखंड रामधुन</p>
+            <div class="di-sep"></div>
+            <div class="di-icon">🪔</div>
+            <h3>501</h3>
+            <p>कुमारी कन्याएं</p>
+            <div class="di-sep"></div>
+            <div class="di-icon">🌸</div>
+            <h3>10 दिन</h3>
+            <p>महायज्ञ उत्सव</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Call to action inside gallery -->
+      <div class="darshan-cta">
+        <a href="#donation" class="btn btn-primary">💛 दान करें — इस यज्ञ का हिस्सा बनें</a>
+        <a href="https://wa.me/917766849909" target="_blank" rel="noopener" class="btn btn-whatsapp">💬 अधिक जानकारी</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 📸 PHOTO GALLERY SECTION -->
+  <section class="section gallery-section" id="gallery">
+    <div class="section-header">
+      <div class="section-icon">📸</div>
+      <h2 class="section-title">फोटो गैलरी</h2>
+      <p class="section-subtitle" style="color:var(--gold-light)">महायज्ञ की दिव्य झलकियाँ — Sacred Moments</p>
+      <div class="section-divider"></div>
+    </div>
+    <div class="gallery-masonry">
+
+      <!-- Mela Gathering image -->
+      <a href="mela-gathering.png" target="_blank" class="gal-item popup-img-link gal-large">
+        <img src="mela-gathering.png" alt="विशाल मलमास मेला व महायज्ञ" loading="lazy"
+          onerror="this.style.display='none'; this.parentElement.classList.add('gal-fallback')" />
+        <div class="gal-caption">🎡 विशाल मलमास मेला</div>
+      </a>
+
+      <!-- Large main image -->
+      <a href="yagya-ceremony.jpg" target="_blank" class="gal-item popup-img-link">
+        <img src="yagya-ceremony.jpg" alt="महायज्ञ समारोह — भव्य दृश्य" loading="lazy"
+          onerror="this.style.display='none'; this.parentElement.classList.add('gal-fallback')" />
+        <div class="gal-caption">🔥 महायज्ञ हवन समारोह</div>
+      </a>
+
+      <!-- Baba photo -->
+      <a href="baba-real.jpg" target="_blank" class="gal-item popup-img-link">
+        <img src="baba-real.jpg" alt="श्री 108 अभिलाष शरण बाबा" loading="lazy"
+          onerror="this.style.display='none'; this.parentElement.classList.add('gal-fallback')" />
+        <div class="gal-caption">🙏 श्री 108 अभिलाष शरण बाबा</div>
+      </a>
+
+      <!-- Gemini image -->
+      <a href="Gemini_Generated_Image_i69j3i69j3i69j3i.png" target="_blank" class="gal-item popup-img-link">
+        <img src="Gemini_Generated_Image_i69j3i69j3i69j3i.png" alt="दिव्य यज्ञ अनुष्ठान" loading="lazy"
+          onerror="this.style.display='none'; this.parentElement.classList.add('gal-fallback')" />
+        <div class="gal-caption">✨ दिव्य यज्ञ अनुष्ठान</div>
+      </a>
+
+      <!-- Stat card 1 -->
+      <div class="gal-item gal-stat">
+        <div class="gal-stat-inner">
+          <div class="gs-om">🪔</div>
+          <div class="gs-num">9</div>
+          <div class="gs-unit">दिन</div>
+          <div class="gs-desc">अखंड रामधुन</div>
+        </div>
+      </div>
+
+      <!-- Stat card 2 -->
+      <div class="gal-item gal-stat">
+        <div class="gal-stat-inner">
+          <div class="gs-om">🌸</div>
+          <div class="gs-num">501</div>
+          <div class="gs-unit">कुमारी कन्याएं</div>
+          <div class="gs-desc">कलश शोभा यात्रा</div>
+        </div>
+      </div>
+
+      <!-- Quote card -->
+      <div class="gal-item gal-stat gal-quote">
+        <div class="gal-stat-inner">
+          <div class="gs-om">🕉️</div>
+          <div class="gs-quote">जय श्री राम</div>
+          <div class="gs-subdesc">विश्व शांति एवं<br/>मानव कल्याण के लिए</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 📅 SCHEDULE SECTION -->
+  <section class="section schedule-section" id="schedule">
+    <div class="section-header">
+      <div class="section-icon">📅</div>
+      <h2 class="section-title">10 दिवसीय कार्यक्रम</h2>
+      <p class="section-subtitle" style="color:var(--gold-light)">20 मई से 30 मई 2026 — हर दिन एक नया उत्सव</p>
+      <div class="section-divider"></div>
+    </div>
+    <div class="schedule-grid">
+      <div class="schedule-card special" data-day="1">
+        <div class="day-badge">दिन 1</div>
+        <div class="schedule-date">20 मई 2026 — बुधवार</div>
+        <div class="schedule-event">
+          <span class="event-icon">🪔</span>
+          <div>
+            <h3>कलश शोभा यात्रा</h3>
+            <p>501 कुमारी कन्याओं के द्वारा भव्य कलश शोभा यात्रा का आयोजन</p>
+          </div>
+        </div>
+      </div>
+      <div class="schedule-card special" data-day="2">
+        <div class="day-badge">दिन 2</div>
+        <div class="schedule-date">21 मई 2026 — गुरुवार</div>
+        <div class="schedule-event">
+          <span class="event-icon">📿</span>
+          <div>
+            <h3>अखंड रामधुन प्रारंभ</h3>
+            <p>9 दिनों तक अनवरत चलने वाली पवित्र रामधुन का शुभारंभ</p>
+          </div>
+        </div>
+      </div>
+      <div class="schedule-card daily" data-day="3-9">
+        <div class="day-badge">दिन 3 से 9</div>
+        <div class="schedule-date">22 मई से 28 मई 2026</div>
+        <div class="schedule-event">
+          <span class="event-icon">🌅</span>
+          <div>
+            <h3>प्रातःकाल व रात्रि पूजन</h3>
+            <p>सुबह 8 से 11 बजे व रात्रि 9 से 1 बजे तक। साँझ में महाराज लीला।</p>
+          </div>
+        </div>
+      </div>
+      <div class="schedule-card daily" data-day="daily">
+        <div class="day-badge">प्रतिदिन — साँझ</div>
+        <div class="schedule-date">20 से 29 मई 2026 — सायं 6–8 बजे</div>
+        <div class="schedule-event">
+          <span class="event-icon">🎵</span>
+          <div>
+            <h3>भजन संध्या एवं कीर्तन</h3>
+            <p>भक्तिमय भजन, कीर्तन एवं महाराज की लीला कथा — सभी भक्तों के लिए प्रवेश निःशुल्क</p>
+          </div>
+        </div>
+      </div>
+      <div class="schedule-card special final" data-day="10">
+        <div class="day-badge grand">दिन 10 — अंतिम दिन</div>
+        <div class="schedule-date">30 मई 2026 — शनिवार</div>
+        <div class="schedule-event">
+          <span class="event-icon">🔥</span>
+          <div>
+            <h3>महायज्ञ विसर्जन</h3>
+            <p>भव्य महायज्ञ का समापन एवं पूर्णाहुति — महाप्रसाद वितरण</p>
+          </div>
+        </div>
+      </div>
+      <div class="schedule-card special" data-day="prasad">
+        <div class="day-badge">प्रतिदिन — प्रसाद</div>
+        <div class="schedule-date">20 से 30 मई 2026 — दोपहर 12 बजे</div>
+        <div class="schedule-event">
+          <span class="event-icon">🌸</span>
+          <div>
+            <h3>महाप्रसाद वितरण</h3>
+            <p>प्रतिदिन सभी श्रद्धालुओं को महाप्रसाद — अन्न क्षेत्र एवं भंडारे का आयोजन</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Daily Timings Banner -->
+    <div class="daily-schedule-banner">
+      <div class="ds-icon">⏰</div>
+      <div>
+        <strong>प्रतिदिन कार्यक्रम:</strong> प्रातः 8:00 से 11:00 बजे &nbsp;|&nbsp; साँझ 6:00 से 8:00 बजे &nbsp;|&nbsp; रात्रि 9:00 से 1:00 बजे &nbsp;|&nbsp; अखंड रामधुन 24×7
+      </div>
+    </div>
+  </section>
+
+  <!-- 🙏 SAINTS SECTION -->
+  <section class="section saints-section" id="saints">
+    <div class="section-header">
+      <div class="section-icon">🪔</div>
+      <h2 class="section-title">पावन संत एवं महात्मा</h2>
+      <p class="section-subtitle">इस महायज्ञ के दिव्य मार्गदर्शक</p>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="saints-grid">
+
+      <!-- Baba Tapasvi -->
+      <div class="saint-card">
+        <div class="saint-aura"></div>
+        <div class="saint-halo-ring"></div>
+        <div class="saint-img-wrapper">
+          <div class="saint-avatar-fallback" style="display:flex">
+            <div class="saint-divine-avatar">
+              <span class="avatar-om">🕉️</span>
+              <div class="avatar-glow-ring"></div>
+            </div>
+          </div>
+        </div>
+        <div class="saint-info">
+          <h3>श्री 108 बाबा तपस्वी नारायण</h3>
+          <p class="saint-title">✨ बगही सरकार ✨</p>
+          <p class="saint-desc">महान तपस्वी एवं सिद्ध संत — जिनकी कृपा से यह महायज्ञ संभव हो रहा है</p>
+          <div class="saint-divider"></div>
+          <p class="saint-blessing">🌸 सभी भक्तों को आशीर्वाद 🌸</p>
+        </div>
+      </div>
+
+      <!-- Ramjanaw Sharan Prachari Baba — FEATURED -->
+      <div class="saint-card featured main-saint">
+        <div class="saint-aura featured-aura"></div>
+        <div class="saint-crown" aria-hidden="true">👑</div>
+        <div class="saint-halo-ring featured-halo"></div>
+        <div class="saint-img-wrapper">
+          <img src="mahatma.jpg" alt="श्री राम जगन्नाथ प्रचारी बाबा" class="saint-img-real"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="saint-avatar-fallback" style="display:none">
+            <div class="saint-divine-avatar featured-divine">
+              <span class="avatar-om">🕉️</span>
+              <div class="avatar-glow-ring"></div>
+              <div class="avatar-glow-ring ring2"></div>
+            </div>
+          </div>
+        </div>
+        <div class="saint-info">
+          <h3>श्री राम जगन्नाथ प्रचारी बाबा</h3>
+          <p class="saint-title">🌟 महायज्ञ मुख्य गुरु 🌟</p>
+          <p class="saint-desc">सम्पूर्ण महायज्ञ के मुख्य मार्गदर्शक — जिनकी प्रेरणा से यह पावन अनुष्ठान हो रहा है</p>
+          <div class="saint-divider"></div>
+          <p class="saint-blessing">🔥 जय श्री राम 🔥</p>
+        </div>
+      </div>
+
+      <!-- Abhilash Sharan Baba — Ayojak -->
+      <div class="saint-card featured">
+        <div class="saint-aura"></div>
+        <div class="saint-halo-ring"></div>
+        <div class="saint-img-wrapper">
+          <img src="baba-real.jpg" alt="श्री 108 अभिलाष शरण बाबा — आयोजक" class="saint-img-real"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="saint-avatar-fallback" style="display:none">
+            <div class="saint-divine-avatar">
+              <span class="avatar-om">🕉️</span>
+              <div class="avatar-glow-ring"></div>
+            </div>
+          </div>
+        </div>
+        <div class="saint-info">
+          <h3>श्री 108 अभिलाष शरण बाबा</h3>
+          <p class="saint-title">✨ आयोजक एवं संयोजक ✨</p>
+          <p class="saint-desc">इस पावन महायज्ञ के मुख्य आयोजक — जिनके अथक परिश्रम से यह उत्सव साकार हो रहा है</p>
+          <div class="saint-divider"></div>
+          <p class="saint-blessing">🌸 जय माँ चामुण्डा 🌸</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Shloka after saints -->
+    <div class="shloka-banner">
+      <p>🌿 <em>संत हृदय नवनीत समाना। कहा कविन पै कहत न जाना॥<br/>निज परिताप द्रवइ नवनीता। पर दुख द्रवहिं संत सुपुनीता॥</em></p>
+    </div>
+  </section>
+
+  <!-- 📝 REGISTRATION SECTION -->
+  <section class="section register-section" id="register">
+    <div class="section-header">
+      <div class="section-icon">📝</div>
+      <h2 class="section-title">पंजीकरण करें</h2>
+      <p class="section-subtitle">दुकानदार, सेवक एवं भक्त — सभी यहाँ पंजीकरण करें</p>
+      <div class="section-divider"></div>
+    </div>
+    <div class="register-info-cards">
+      <div class="reg-info-card">
+        <div class="reg-icon">🏪</div>
+        <h3>दुकान / स्टॉल</h3>
+        <p>मेले में दुकान लगाने के लिए पूर्व पंजीकरण करें। बेहतर प्रबंधन के लिए आवश्यक।</p>
+      </div>
+      <div class="reg-info-card">
+        <div class="reg-icon">🤝</div>
+        <h3>सेवक / सहयोगी</h3>
+        <p>इस पावन यज्ञ में सेवा एवं सहयोग देने के लिए अपना नाम दर्ज करें।</p>
+      </div>
+      <div class="reg-info-card">
+        <div class="reg-icon">🙏</div>
+        <h3>भक्त / दर्शनार्थी</h3>
+        <p>दर्शन एवं आशीर्वाद प्राप्त करने के लिए पंजीकरण करें। प्रसाद पाएं।</p>
+      </div>
+    </div>
+
+    <form class="register-form" id="registerForm">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="regName">👤 आपका पूरा नाम</label>
+          <input type="text" id="regName" name="Name" placeholder="अपना नाम लिखें" required />
+        </div>
+        <div class="form-group">
+          <label for="regPhone">📱 मोबाइल नंबर</label>
+          <input type="tel" id="regPhone" name="Mobile" placeholder="मोबाइल नंबर" required />
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="regVillage">🏠 गाँव / शहर</label>
+          <input type="text" id="regVillage" name="City_Village" placeholder="अपना गाँव या शहर" />
+        </div>
+        <div class="form-group">
+          <label for="regType">🎯 पंजीकरण का प्रकार</label>
+          <select id="regType" name="Registration_Type" required>
+            <option value="">-- प्रकार चुनें --</option>
+            <option value="दुकान / स्टॉल लगाना">दुकान / स्टॉल लगाना</option>
+            <option value="सेवक / सहयोगी">सेवक / सहयोगी</option>
+            <option value="भक्त / दर्शनार्थी">भक्त / दर्शनार्थी</option>
+            <option value="अन्य">अन्य</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group full-width">
+        <label for="regMessage">💬 विशेष संदेश (वैकल्पिक)</label>
+        <textarea id="regMessage" name="Message" rows="3" placeholder="कोई बात कहनी हो तो यहाँ लिखें..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-form" id="regSubmitBtn">
+        ✅ पंजीकरण पूरा करें
+      </button>
+    </form>
+  </section>
+
+  <!-- 💛 DONATION SECTION -->
+  <section class="section donation-section" id="donation">
+    <div class="donation-bg-pattern"></div>
+    <div class="section-header">
+      <div class="section-icon">💛</div>
+      <h2 class="section-title">दान करें — सहयोग करें</h2>
+      <p class="section-subtitle">तन, मन, वचन और धन से इस महायज्ञ को सफल बनाएं</p>
+      <div class="section-divider"></div>
+    </div>
+    <div class="donation-verse">
+      <p>🌿 <em>तुलसी पंछी के पिये, घटे न सरिता नीर।<br/>धर्म किये धन न घटे, जो सहाय रघुबीर॥</em></p>
+    </div>
+
+    <!-- ══ TWO-COLUMN: Form LEFT | QR RIGHT ══ -->
+    <div class="donation-layout">
+
+      <!-- ── LEFT: Razorpay Form ── -->
+      <div class="donation-col-form">
+        <p class="donation-col-label">💳 Razorpay से भुगतान करें</p>
+
+        <!-- Amount buttons -->
+        <div class="donation-amounts">
+          <button class="amt-btn" onclick="setAmount(101,this)">₹ 101</button>
+          <button class="amt-btn" onclick="setAmount(251,this)">₹ 251</button>
+          <button class="amt-btn popular" onclick="setAmount(501,this)">₹ 501 ⭐</button>
+          <button class="amt-btn" onclick="setAmount(1100,this)">₹ 1,100</button>
+          <button class="amt-btn" onclick="setAmount(5100,this)">₹ 5,100</button>
+          <button class="amt-btn gold" onclick="setAmount(11000,this)">₹ 11,000 👑</button>
+        </div>
+
+        <form id="donationForm" class="donation-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="donorName">👤 दानकर्ता का नाम</label>
+              <input type="text" id="donorName" name="Donor_Name" placeholder="आपका नाम" required />
+            </div>
+            <div class="form-group">
+              <label for="donorPhone">📱 मोबाइल नंबर</label>
+              <input type="tel" id="donorPhone" name="Mobile_Number" placeholder="मोबाइल नंबर" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="donorVillage">🏠 गाँव / शहर</label>
+              <input type="text" id="donorVillage" name="Village" placeholder="आपका गाँव या शहर" />
+            </div>
+            <div class="form-group">
+              <label for="donorAmount">💰 दान राशि (₹)</label>
+              <input type="number" id="donorAmount" name="Amount" placeholder="राशि लिखें" min="1" required />
+            </div>
+          </div>
+
+          <!-- Single-line: payment methods + trust badges -->
+          <div class="payment-info-bar">
+            <span class="pib-method"><span>📱</span> UPI</span>
+            <span class="pib-method"><span>💳</span> Card</span>
+            <span class="pib-method"><span>🏦</span> Net Banking</span>
+            <span class="pib-method"><span>👜</span> Wallet</span>
+            <span class="pib-sep">|</span>
+            <span class="pib-trust">🔒 Secure</span>
+            <span class="pib-trust">✅ RBI</span>
+            <span class="pib-trust">🇮🇳 India</span>
+          </div>
+
+          <button type="submit" class="btn btn-donate btn-donate-pulse" id="donateSubmitBtn">
+            💳 अभी दान करें — Razorpay Payment Page
+          </button>
+          <p class="donate-note">नाम और राशि भरकर क्लिक करें → Razorpay Payment Page खुलेगी</p>
+        </form>
+      </div>
+
+      <!-- ── DIVIDER ── -->
+      <div class="donation-or-sep"><span>या</span></div>
+
+      <!-- ── RIGHT: QR Code ── -->
+      <div class="donation-col-qr">
+        <p class="donation-col-label">📱 UPI से सीधे दान करें</p>
+        <div class="qr-wrapper qr-wrapper-lg">
+          <img src="phonepay-qr.png" alt="PhonePe QR Code — महायज्ञ दान" class="qr-img qr-img-lg"
+            onerror="this.style.display='none'; this.parentElement.classList.add('qr-missing')" />
+        </div>
+        <div class="qr-upi-badges">
+          <span>📱 PhonePe</span>
+          <span>💚 GPay</span>
+          <span>🔵 Paytm</span>
+          <span>🟠 BHIM</span>
+        </div>
+        <p class="qr-scan-note">📷 कोई भी UPI App से QR Scan करें</p>
+        <p class="dp-receipt-note">📸 भुगतान के बाद screenshot लें<br/>WhatsApp करें: <strong>77668 49909</strong></p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 📞 CONTACT SECTION -->
+  <section class="section contact-section" id="contact">
+    <div class="section-header">
+      <div class="section-icon">📞</div>
+      <h2 class="section-title">संपर्क करें</h2>
+      <p class="section-subtitle">किसी भी जानकारी के लिए हमसे संपर्क करें</p>
+      <div class="section-divider"></div>
+    </div>
+    <div class="contact-grid">
+      <!-- Mahayagya Committee Phone -->
+      <a href="tel:7766849909" class="contact-card phone">
+        <div class="contact-icon-wrap">
+          <div class="contact-icon">📞</div>
+        </div>
+        <h3>महायज्ञ समिति</h3>
+        <p class="contact-label">फोन पर संपर्क करें</p>
+        <p class="contact-number">77668 49909</p>
+        <span class="contact-cta">अभी कॉल करें →</span>
+      </a>
+
+      <!-- WhatsApp - Mahayagya -->
+      <a href="https://wa.me/917766849909" target="_blank" rel="noopener" class="contact-card whatsapp">
+        <div class="contact-icon-wrap">
+          <div class="contact-icon">💬</div>
+        </div>
+        <h3>WhatsApp संपर्क</h3>
+        <p class="contact-label">महायज्ञ व्हाट्सऐप</p>
+        <p class="contact-number">77668 49909</p>
+        <span class="contact-cta">WhatsApp खोलें →</span>
+      </a>
+
+      <!-- Email Contact -->
+      <a href="mailto:osdhyan567@gmail.com" class="contact-card email">
+        <div class="contact-icon-wrap">
+          <div class="contact-icon">📧</div>
+        </div>
+        <h3>ईमेल संपर्क</h3>
+        <p class="contact-label">ईमेल भेजें</p>
+        <p class="contact-number" style="font-size:0.9rem">osdhyan567@gmail.com</p>
+        <span class="contact-cta">ईमेल भेजें →</span>
+      </a>
+    </div>
+
+    <div class="org-info">
+      <div class="org-info-inner">
+        <h3>🏘️ आयोजक संस्था</h3>
+        <div class="org-details">
+          <p><span class="org-label">निवेदक:</span> समस्त राज लोमा</p>
+          <p><span class="org-label">सहयोगी:</span> समस्त गायघाट क्षेत्रवासी</p>
+          <p><span class="org-label">स्थान:</span> लोमा कचहरी, गायघाट, मुजफ्फरपुर, बिहार — 843118</p>
+          <p><span class="org-label">दिनांक:</span> 20 मई 2026 से 30 मई 2026</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 💛 RECENT DONORS TICKER -->
+  <div class="donors-bar" id="donorsBar">
+    <div class="donors-bar-label">🙏 हाल के दानकर्ता</div>
+    <div class="donors-ticker-wrap">
+      <div class="donors-ticker" id="donorsTicker">
+        <!-- populated by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- 🔥 FOOTER -->
+  <footer class="footer">
+    <div class="footer-mandala" aria-hidden="true">🕉️</div>
+    <div class="footer-content">
+      <div class="footer-logo">
+        <span class="footer-om">🕉️</span>
+        <h2>अखिल विश्व कल्याणार्थ<br/>श्री सियाराम नाम महायज्ञ</h2>
+        <p>मलमास मेला — लोमा कचहरी, गायघाट, मुजफ्फरपुर, बिहार</p>
+      </div>
+
+      <div class="footer-links-grid">
+        <div class="footer-col">
+          <h4>📅 कार्यक्रम</h4>
+          <ul>
+            <li>20–30 मई 2026</li>
+            <li>कलश शोभा यात्रा</li>
+            <li>अखंड रामधुन</li>
+            <li>महाप्रसाद वितरण</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>📍 स्थान</h4>
+          <ul>
+            <li>लोमा कचहरी</li>
+            <li>गायघाट, मुजफ्फरपुर</li>
+            <li>बिहार — 843118</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>📞 संपर्क</h4>
+          <ul>
+            <li><a href="tel:7766849909">📞 77668 49909</a></li>
+            <li><a href="https://wa.me/917766849909" target="_blank" rel="noopener">💬 WhatsApp</a></li>
+            <li><a href="mailto:osdhyan567@gmail.com">📧 ईमेल करें</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-verse">
+        <p class="footer-ram">🌿 जय श्री राम &nbsp;|&nbsp; जय माँ चामुण्डा &nbsp;|&nbsp; जय हनुमान 🌿</p>
+        <p>विश्व शांति एवं मानव कल्याण के लिए समर्पित</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-mantra">🙏 हर हर महादेव &nbsp;|&nbsp; जय श्री राम &nbsp;|&nbsp; जय माँ चामुण्डा 🙏</p>
+
+      <!-- Dhanorix Platform Info -->
+      <div class="developer-credit">
+        <div class="dev-inner">
+          <div class="dev-logo">
+            <span class="dev-icon">💻</span>
+            <div>
+              <p class="dev-brand">Dhanorix Software Services</p>
+              <p class="dev-tagline">डिजिटल भारत — Digital Bihar</p>
+            </div>
+          </div>
+          <div class="dev-services">
+            <span class="dev-service-badge">🌐 वेबसाइट</span>
+            <span class="dev-service-badge">📱 App</span>
+            <span class="dev-service-badge">🎨 Design</span>
+            <span class="dev-service-badge">☁️ Hosting</span>
+          </div>
+          <p class="dev-contact">
+            📧 <a href="mailto:osdhyan567@gmail.com">osdhyan567@gmail.com</a>
+            &nbsp;|&nbsp;
+            📞 <a href="tel:9334892585">93348 92585</a>
+            &nbsp;|&nbsp;
+            💬 <a href="https://wa.me/919334892585" target="_blank" rel="noopener">WhatsApp</a>
+            &nbsp;|&nbsp;
+            🌐 <a href="https://dhanorix.vercel.app/" target="_blank" rel="noopener">dhanorix.vercel.app</a>
+          </p>
+          <p class="dev-note">यदि आप भी अपनी संस्था, इवेंट या व्यवसाय के लिए वेबसाइट बनवाना चाहते हैं तो संपर्क करें।</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 🔔 Sticky WhatsApp Button -->
+  <a href="https://wa.me/917766849909" target="_blank" rel="noopener" class="sticky-whatsapp" id="stickyWA" aria-label="WhatsApp पर संपर्क करें">
+    <span class="wa-icon">💬</span>
+    <span class="wa-label">महायज्ञ सहायता</span>
+  </a>
+
+  <!-- 🔝 Back to Top -->
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()" aria-label="ऊपर जाएं">
+    <span>⬆</span>
+  </button>
+
+  <!-- 🎵 Om Sound Btn (bottom right, above WhatsApp) -->
+  <button class="om-sound-btn" id="omSoundBtn" onclick="playOmSound()" title="ॐ ध्वनि बजाएं" aria-label="Om sound">
+    <span>🕉️</span>
+  </button>
+
+  <!-- Success Modal -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <div class="modal-icon">🙏</div>
+      <h2 id="modalTitle">धन्यवाद!</h2>
+      <p id="modalMsg">आपका पंजीकरण सफलतापूर्वक हो गया है।</p>
+      <button onclick="closeModal()" class="btn btn-primary">✅ ठीक है</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
