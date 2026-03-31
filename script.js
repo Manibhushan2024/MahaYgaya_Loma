@@ -229,48 +229,80 @@ function initDonationForm() {
     }
 
     btn.disabled = true;
-    btn.textContent = '⏳ भुगतान पेज खुल रही है...';
+    btn.textContent = '⏳ प्रोसेस हो रहा है...';
 
-    // 1. Save donor info to localStorage immediately
-    try {
-      const donations = JSON.parse(localStorage.getItem('maha_donations') || '[]');
-      donations.unshift({ name, phone, village, amount, time: new Date().toISOString(), status: 'initiated' });
-      localStorage.setItem('maha_donations', JSON.stringify(donations.slice(0, 50)));
-    } catch (_) {}
+    if (typeof window.Razorpay === 'undefined') {
+      showNotification('❌ Razorpay लोड नहीं हुआ। इंटरनेट जाँचें।', 'warning');
+      btn.disabled = false;
+      btn.textContent = '💳 अभी दान करें — Razorpay से';
+      return;
+    }
 
-    // 2. Add name to donor ticker immediately
-    window.addDonorToTicker(name);
+    // Open Razorpay checkout inline (same window popup)
+    const options = {
+      key:         RAZORPAY_KEY,
+      amount:      Math.round(Number(amount) * 100),  // paise
+      currency:    'INR',
+      name:        'श्री सियाराम नाम महायज्ञ',
+      description: `महायज्ञ दान ₹${amount} — विश्व शांति एवं मानव कल्याण`,
+      image:       'yagya-ceremony.jpg',
+      handler: async function (response) {
+        // ✅ Only on SUCCESSFUL payment — add to ticker + save
+        window.addDonorToTicker(name);
 
-    // 3. Try to notify admin via email (works on Vercel; silent fail locally)
-    try {
-      await fetch('/api/donate', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          Donor_Name: name, Mobile_Number: phone,
-          Village: village, Amount: amount,
-          Payment_ID: 'RZP-Page-' + Date.now()
-        })
-      });
-    } catch (_) {}
+        try {
+          const donations = JSON.parse(localStorage.getItem('maha_donations') || '[]');
+          donations.unshift({ name, phone, village, amount, paymentId: response.razorpay_payment_id, time: new Date().toISOString() });
+          localStorage.setItem('maha_donations', JSON.stringify(donations.slice(0, 50)));
+        } catch (_) {}
 
-    // 4. Open Razorpay Payment Page in new tab
-    window.open('https://rzp.io/rzp/7ahArqnW', '_blank');
+        // Try admin email notification (works on Vercel)
+        try {
+          await fetch('/api/donate', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              Donor_Name: name, Mobile_Number: phone,
+              Village: village, Amount: amount,
+              Payment_ID: response.razorpay_payment_id
+            })
+          });
+        } catch (_) {}
 
-    // 5. Show success modal
-    showModal(
-      '💛 Razorpay Payment Page खुल गई!',
-      `${name} जी, Razorpay Payment Page नए tab में खुल गई है।\n\n` +
-      `➡️ वहाँ ₹${amount} का भुगतान पूरा करें।\n\n` +
-      `✅ भुगतान के बाद Razorpay की receipt आपके मोबाइल पर आएगी।\n` +
-      `📸 Receipt का screenshot लें — यही आपकी पावती है।\n\n` +
-      `🙏 जय श्री राम — आपका दान महायज्ञ को सफल बनाएगा!`
-    );
+        showModal(
+          '💛 जय श्री राम! दान के लिए धन्यवाद!',
+          `${name} जी, ₹${amount} का दान सफलतापूर्वक प्राप्त हुआ। 🙏\n\n` +
+          `✅ Payment ID: ${response.razorpay_payment_id}\n\n` +
+          `📧 Razorpay से receipt आपके मोबाइल पर आएगी।\n` +
+          `इस Payment ID को पावती के रूप में सहेजें।\n\n` +
+          `आपकी भक्ति से यह महायज्ञ सफल होगा। 🌸 जय श्री राम 🌸`
+        );
+        document.querySelectorAll('.amt-btn').forEach(b => b.classList.remove('selected'));
+        form.reset();
+        btn.disabled = false;
+        btn.textContent = '💳 अभी दान करें — Razorpay से';
+      },
+      prefill: { name, contact: phone, email: '' },
+      notes: { donor_village: village, purpose: 'MahaYagya Donation' },
+      theme: { color: '#9B1B30' },
+      modal: {
+        ondismiss: function () {
+          btn.disabled = false;
+          btn.textContent = '💳 अभी दान करें — Razorpay से';
+          showNotification('⚠️ भुगतान रद्द किया गया।', 'warning');
+        },
+        confirm_close: true,
+        escape: false
+      }
+    };
 
-    document.querySelectorAll('.amt-btn').forEach(b => b.classList.remove('selected'));
-    form.reset();
-    btn.disabled = false;
-    btn.textContent = '💳 अभी दान करें — Razorpay Payment Page';
+    const rzp = new window.Razorpay(options);
+    rzp.on('payment.failed', function (resp) {
+      btn.disabled = false;
+      btn.textContent = '💳 अभी दान करें — Razorpay से';
+      showNotification('❌ भुगतान विफल: ' + (resp.error.description || 'पुनः प्रयास करें'), 'warning');
+    });
+    rzp.open();
   });
 }
 
